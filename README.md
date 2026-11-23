@@ -16,7 +16,7 @@ I bridge 6+ years of high-traffic frontend product architecture with automated, 
 
 **AI**
 
-<img src="https://img.shields.io/badge/-Cursor-000000?style=flat-square&logo=cursor&logoColor=white" alt="Cursor" /> <img src="https://img.shields.io/badge/-Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude" />
+<img src="https://img.shields.io/badge/-Zed-000000?style=flat-square" alt="Zed" /> <img src="https://img.shields.io/badge/-Cursor-000000?style=flat-square&logo=cursor&logoColor=white" alt="Cursor" /> <img src="https://img.shields.io/badge/-Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude" /> <img src="https://img.shields.io/badge/-Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" /> <img src="https://img.shields.io/badge/-Qwen-61507C?style=flat-square&logo=qwen&logoColor=white" alt="Qwen" />
 
 **Cloud & Infrastructure**
 
