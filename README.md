@@ -10,9 +10,11 @@
 
 I bridge 6+ years of high-traffic frontend product architecture with automated, resilient cloud infrastructure.
 
-- **Production Track Record:** Engineered 6+ years of high-traffic web applications, design systems, and real-time data interfaces for major platforms including Thalex, DPG Media, ANWB Verkeer, and Van Lanschot Kempen. Currently lead the Svelte frontend architecture and founding team operations for Toekomst.org.
+- **Production Track Record:** Engineered 6+ years of high-traffic web applications, design systems, and real-time data interfaces for major platforms including Thalex, DPG Media, ANWB Verkeer, and Van Lanschot Kempen. Currently lead the Svelte frontend architecture for Toekomst.org, where I shipped the company-wide design system: measured design tokens, five framework-free web components, and the release pipeline that delivers them.
 
-- **Cloud & Infrastructure Focus:** Expanding full-stack engineering capabilities into automated cloud topology, container orchestration, and Infrastructure as Code across Linux, Docker, Kubernetes, Terraform, and AWS.
+- **AI-Native Delivery:** Production work runs through an agent loop I operate: strategy documents and governance rules (AGENTS.md) the agents read, generation, then verification before anything ships. This year that loop caught two releases the AI had certified as fixed but weren't. Generation is the easy part. Judgment is the job.
+
+- **Cloud & Infrastructure Focus:** Expanding into the infrastructure layer on a structured DevOps track: eleven earned course certificates (Linux, Go, SQL, Docker latest), with AWS and CI/CD next. Verified at [boot.dev/u/jdev-online](https://www.boot.dev/u/jdev-online).
 
 **AI**
 
