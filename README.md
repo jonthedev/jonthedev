@@ -8,11 +8,15 @@
 
 ### Senior Product & Full-Stack Engineer | Amsterdam & Remote (EU / UK / US)
 
-Six years shipping production web platforms and APIs for regulated banking, real-time crypto trading, and high-traffic media—where uptime, latency, and release safety are non-negotiable.
+I build and scale web platforms, APIs, and design systems.
 
-I help product teams ship faster and leaner, owning design systems, APIs, and the release pipelines they ship through. Across recent builds, that has meant cutting infra overhead by 42%, speeding up developer onboarding by 25%, and hitting 3 to 4 times shipping throughput using AI-governed workflows with strict quality gates.
+Over six years shipping complex products, my work has helped teams:
 
-For startups and scale-ups, that means owning frontend architecture, design systems, APIs, and AI-governed release pipelines with senior ownership from day one.
+- Cut infrastructure costs by 42%
+- Speed up developer onboarding by 25%
+- Hit 3–4x shipping throughput using AI-assisted workflows and automated testing
+
+Available for B2B contracts, fractional senior engineering, and scoped product delivery.
 
 - **Case Studies:** [AI-Governed Design System (Toekomst.org)](https://j-dev.online/case-studies/toekomst) · [Zero-Downtime Edge Migration (Netlify → Cloudflare)](https://j-dev.online/case-studies/netlify-to-cloudflare)
 - **Open Source:** [ai-assisted-delivery](https://github.com/jonthedev/ai-assisted-delivery) — living notes on AI-assisted delivery across editors, agents, and models: rules, skills, MCP configs, and what actually worked
